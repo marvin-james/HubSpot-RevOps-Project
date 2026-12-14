@@ -1,118 +1,29 @@
-
 # Revenue Operations & CRM Implementation
 
-## Project Overview
+Independent, in-progress HubSpot CRM project for a simulated B2B SaaS business. All customer interactions and deal values are simulated.
 
-This independent project demonstrates how HubSpot CRM
-can be used to manage sales operations, organize customer
-data, qualify opportunities, and forecast revenue within
-a simulated B2B SaaS company.
+## Sales pipeline configuration
+Configured seven stages with closing probabilities of 20%, 40%, 60%, 80%, 90%, 100% and 0%, respectively.
 
-## Business Problem
+![Sales pipeline](sales-pipeline.png)
 
-A growing SaaS company needs a centralized system to
-manage customer information, track sales opportunities,
-standardize its sales process, and improve revenue
-visibility.
+## Pipeline management and revenue forecasting
+The Summit Logistics Professional Plan opportunity is valued at $3,600 annually. At the Qualified Opportunity stage (40%), its weighted value is $1,440 ($3,600 × 40%). This is expected pipeline value, not realized revenue.
 
-## Project Objectives
+![Pipeline board](pipeline-board.png)
 
-- Build a structured sales pipeline.
-- Centralize customer and company information.
-- Standardize lead qualification.
-- Track sales activities and follow-ups.
-- Improve visibility into expected revenue.
-- Maintain accurate and consistent CRM data.
+## CRM records and sales activities
+Associated contact, company and deal records, documented simulated interactions, completed a demo scheduling task and created a follow-up task.
 
-## Tools and Methodologies
+![CRM deal management](crm-deal-management.png)
 
-- HubSpot CRM
-- BANT Qualification Framework
-- Sales Pipeline Management
-- Probability-Weighted Revenue Forecasting
-- Business Process Mapping
+## BANT qualification
+Documented budget ($5,000 annually), authority, need (inventory tracking and operational efficiency), and timeline (30 days).
 
-## Sales Pipeline Configuration
+![BANT qualification](bant-qualification.png)
 
-| Deal Stage | Closing Probability |
-|---|---:|
-| Discovery Call Scheduled | 20% |
-| Qualified Opportunity | 40% |
-| Product Demo Scheduled | 60% |
-| Proposal & Negotiation | 80% |
-| Contract Sent | 90% |
-| Closed Won | 100% |
-| Closed Lost | 0% |
-
-Each stage represents a different level of purchasing
-readiness and helps standardize opportunity progression.
-
-## CRM Data Management
-
-Created and associated contact, company, and deal
-records to establish a centralized view of customer
-information and sales activities.
-
-### Simulated Customer
-
-- Company: Summit Logistics
-- Contact: James Carter
-- Position: Operations Manager
-- Product: Professional Plan
-- Annual Deal Value: $3,600
-
-## Lead Qualification
-
-Applied the BANT framework to evaluate the opportunity.
-
-| Criteria | Assessment |
-|---|---|
-| Budget | $5,000 |
-| Authority | Purchasing decision-maker |
-| Need | Inventory tracking and operational efficiency |
-| Timeline | Within 30 days |
-
-## Revenue Forecasting
-
-Calculated probability-weighted revenue based on
-the opportunity's current sales stage.
-
-- Annual Deal Value: $3,600
-- Closing Probability: 40%
-- Weighted Revenue: $1,440
-
-Formula:
-
-Weighted Revenue = Deal Value × Closing Probability
-
-This provides visibility into expected pipeline revenue
-rather than relying solely on total opportunity value.
-
-## Sales Activity Management
-
-- Documented discovery call notes.
-- Created product demonstration scheduling tasks.
-- Established follow-up activities.
-- Associated sales activities with relevant CRM records.
-
-## Future Improvements
-
-- Sales performance dashboards
-- Customer segmentation
-- Marketing and sales alignment
-- Workflow automation
-- Pipeline conversion analysis
-- Revenue reporting
-
-## Project Status
-
-In Progress
-
-All customer records and financial figures used in
-this project are simulated for educational purposes.
+## Next steps
+Expand the simulated pipeline, build reporting dashboards, explore segmentation and workflow automation.
 
 ## Author
-
-Marvin-James Mbibu
-
-Computer Science | Revenue Operations | Business Analytics
+Marvin-James Mbibu | [HubSpot Revenue Operations Certification](https://app-na2.hubspot.com/academy/achievements/dkl48rxv/en/1/marvin-james-mbibu/hubspot-revenue-operations-certified)
